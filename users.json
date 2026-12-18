@@ -1,0 +1,32 @@
+[
+  {
+    "userId": "amruta101",
+    "name": "Amruta",
+    "password": "$2b$10$mDJT7Yf/Uc9cKZnHe85hjuOQeHa8Mk5d7D6SuxzZ1f91cF/ku.mae"
+  },
+  {
+    "userId": "amruta12",
+    "name": "AMRUTA YADAV",
+    "password": "$2b$10$CSN8wR0s6i.U1iF5HuP9MO7VJ1mlkgNQS8DLyHyZ.jusBwsbtJQb2"
+  },
+  {
+    "userId": "h12",
+    "name": "honey",
+    "password": "$2b$10$.ziyPoyTM4dPc9a7Ak3pHOLP2K9gHAbTi9Fcc1x3EfyKtUPElZAfu"
+  },
+  {
+    "userId": "user1",
+    "name": "abc",
+    "password": "$2b$10$3nEGitmEcGgHyX/TZ067aeKOjIiz2MpZDIae2PN9FZPVFHbHoo78C"
+  },
+  {
+    "userId": "u1",
+    "name": "priya",
+    "password": "$2b$10$COWnuZBUygp1oG1DFfSjcuY5kL5okMoAZLOmJPI6T3aUuk1/bRClG"
+  },
+  {
+    "userId": "kirti12",
+    "name": "kirti",
+    "password": "$2b$10$6R1rdp8SnR2nkzDiG.kYw.UHN8UT1JNJgevgnxWNVqW/.ef/Y0Rs6"
+  }
+]
